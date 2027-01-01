@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kavya Subramanian — Biology Portfolio &amp; Lab Monograph</title>
+  <meta name="description" content="Undergraduate research portfolio of Kavya Subramanian (B.S. Honours, IISER Pune, Class of 2027). Investigating vascular branching under hypoxic stress and alpine pollinator networks.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#research">Skip to research</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#folio">Kavya Subramanian</a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation menu">
+        <svg class="menu-icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="8" x2="20" y2="8"></line>
+          <line x1="4" y1="16" x2="20" y2="16"></line>
+        </svg>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="#research">Research</a>
+        <a class="nav-link" href="#methods">Methods</a>
+        <a class="nav-link" href="#publications">Publications</a>
+        <a class="nav-link" href="#curriculum">Record</a>
+        <a class="nav-link" href="#contact">Contact</a>
+        <button type="button" class="btn btn-primary btn-sm" data-print-cv>Print CV</button>
+      </nav>
+    </div>
+  </header>
+
+  <section id="folio" class="hero" aria-label="Introduction">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <h1 class="hero-title">Kavya Subramanian</h1>
+        <p class="hero-deck">Investigating vascular branching under hypoxic stress and alpine pollinator networks through confocal microscopy, R, and botanical field surveys.</p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#research">Read research</a>
+          <button type="button" class="btn btn-secondary" data-print-cv>Print CV</button>
+        </div>
+
+        <div class="hero-meta" aria-label="Academic summary">
+          <span>IISER Pune</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>B.S. Honours 2027</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span class="mono-num">CGPA 9.14</span>
+        </div>
+      </div>
+
+      <figure class="hero-plate">
+        <div class="hero-media-frame">
+          <video id="hero-video" autoplay muted playsinline loop preload="metadata" poster="assets/media/plate-botanical-anatomy.jpg" aria-label="Animated botanical and human vascular anatomy specimen plate">
+            <source src="assets/media/hero-anatomy-bloom.mp4" type="video/mp4">
+            Your browser does not support embedded video. The static specimen plate is shown instead.
+          </video>
+        </div>
+        <figcaption class="plate-controls">
+          <div class="plate-control-group">
+            <button id="hero-video-toggle" class="plate-btn" type="button" aria-pressed="false">Pause specimen</button>
+            <button id="hero-video-replay" class="plate-btn" type="button">Replay</button>
+          </div>
+          <span class="plate-caption">Plate I &middot; Vascular &amp; botanical study</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <main id="main" class="monograph-grid">
+    <aside class="chapter-rail" aria-label="Chapters">
+      <nav class="rail-nav" aria-label="Section index">
+        <a class="rail-link is-active" href="#research"><span class="rail-num">i.</span> Research</a>
+        <a class="rail-link" href="#methods"><span class="rail-num">ii.</span> Methods</a>
+        <a class="rail-link" href="#publications"><span class="rail-num">iii.</span> Publications</a>
+        <a class="rail-link" href="#curriculum"><span class="rail-num">iv.</span> Record</a>
+        <a class="rail-link" href="#contact"><span class="rail-num">v.</span> Contact</a>
+      </nav>
+    </aside>
+
+    <div class="monograph-content">
+      <section id="research" class="chapter reveal" aria-labelledby="research-heading">
+        <header class="chapter-header">
+          <h2 id="research-heading">Research inquiries</h2>
+          <p class="chapter-lead">Honours work pairing whole-mount confocal imaging with graph-based morphometry, alongside alpine pollination fieldwork and reproducible image-analysis tooling.</p>
+        </header>
+
+        <article class="dark-chamber" aria-labelledby="chamber-title">
+          <div class="chamber-top">
+            <div>
+              <h3 id="chamber-title" class="chamber-title">Endothelial Branching Under Mild Hypoxia</h3>
+              <p class="chamber-sub">Vascular Morphogenesis Lab, IISER Pune &middot; 2025&ndash;2026</p>
+            </div>
+            <span class="specimen-code">BIO-2026-04</span>
+          </div>
+
+          <p class="chamber-summary">Quantified tip-cell bifurcation geometry across <span class="mono-num">314 confocal z-stacks</span> (<span class="mono-num">n = 48 specimens</span>) cultured at 21% versus 3% O&#8322;, recording a <span class="mono-num">14.6% vessel density shift</span> before detectable lumen dilation (<span class="mono-num">p = 0.0041</span>).</p>
+
+          <div class="fig-tabs" role="tablist" aria-label="Study figures">
+            <button type="button" class="fig-tab is-active" role="tab" id="tab-branching" aria-selected="true" aria-controls="panel-branching" data-fig-tab="branching">Bifurcation schematic</button>
+            <button type="button" class="fig-tab" role="tab" id="tab-hypoxia" aria-selected="false" aria-controls="panel-hypoxia" data-fig-tab="hypoxia">O&#8322; comparison</button>
+            <button type="button" class="fig-tab" role="tab" id="tab-pipeline" aria-selected="false" aria-controls="panel-pipeline" data-fig-tab="pipeline">Pipeline</button>
+          </div>
+
+          <div class="fig-stage">
+            <div id="panel-branching" class="fig-panel" role="tabpanel" aria-labelledby="tab-branching" data-fig-panel="branching">
+              <svg viewBox="0 0 680 264" role="img" aria-labelledby="svg-branching-title svg-branching-desc" width="100%">
+                <title id="svg-branching-title">Vascular bifurcation schematic under normoxia and mild hypoxia</title>
+                <desc id="svg-branching-desc">Comparison of endothelial branching geometry showing a wider daughter bifurcation angle and secondary tip-cell sprouting at 3 percent oxygen compared with 21 percent oxygen.</desc>
+
+                <line x1="340" y1="22" x2="340" y2="242" stroke="rgba(242,239,231,0.14)" stroke-width="1" stroke-dasharray="3 4"></line>
+
+                <text x="32" y="34" fill="#7EB094" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="0.04em">A. NORMOXIA (21% O&#8322;)</text>
+                <text x="372" y="34" fill="#7F9BF0" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="0.04em">B. MILD HYPOXIA (3% O&#8322;)</text>
+
+                <!-- Normoxic tree -->
+                <path d="M52 150 L146 150 L214 96 L282 78" fill="none" stroke="#7EB094" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M146 150 L220 198 L286 212" fill="none" stroke="#7EB094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M214 96 L278 124" fill="none" stroke="rgba(126,176,148,0.65)" stroke-width="1.5" stroke-linecap="round"></path>
+                <path d="M146 150 m28 0 a28 28 0 0 0 -6 -17" fill="none" stroke="#C2C5BC" stroke-width="1" stroke-dasharray="2 2"></path>
+                <circle cx="146" cy="150" r="3.5" fill="#202622" stroke="#F2EFE7" stroke-width="1.5"></circle>
+                <circle cx="214" cy="96" r="3" fill="#202622" stroke="#7EB094" stroke-width="1.5"></circle>
+                <circle cx="220" cy="198" r="3" fill="#202622" stroke="#7EB094" stroke-width="1.5"></circle>
+
+                <text x="72" y="139" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">d&#8320; = 18.4 &#956;m</text>
+                <text x="180" y="153" fill="#F2EFE7" font-family="JetBrains Mono, monospace" font-size="10">&#952; = 52.4&#176;</text>
+                <text x="234" y="68" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">d&#8321;</text>
+                <text x="252" y="226" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">d&#8322;</text>
+
+                <!-- Hypoxic tree -->
+                <path d="M388 150 L478 150 L534 74 L608 58" fill="none" stroke="#7F9BF0" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M478 150 L542 214 L616 226" fill="none" stroke="#7F9BF0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M534 74 L604 106" fill="none" stroke="rgba(127,155,240,0.8)" stroke-width="1.5" stroke-linecap="round"></path>
+                <path d="M542 214 L600 176" fill="none" stroke="rgba(127,155,240,0.8)" stroke-width="1.5" stroke-linecap="round"></path>
+                <path d="M506 112 L552 132 L612 136" fill="none" stroke="#F2EFE7" stroke-width="1.5" stroke-dasharray="4 3" stroke-linecap="round"></path>
+                <path d="M478 150 m26 0 a26 26 0 0 0 -10 -21" fill="none" stroke="#C2C5BC" stroke-width="1" stroke-dasharray="2 2"></path>
+                <circle cx="478" cy="150" r="3.5" fill="#202622" stroke="#F2EFE7" stroke-width="1.5"></circle>
+                <circle cx="534" cy="74" r="3" fill="#202622" stroke="#7F9BF0" stroke-width="1.5"></circle>
+                <circle cx="542" cy="214" r="3" fill="#202622" stroke="#7F9BF0" stroke-width="1.5"></circle>
+                <circle cx="506" cy="112" r="3" fill="#7F9BF0" stroke="#F2EFE7" stroke-width="1"></circle>
+                <circle cx="612" cy="136" r="2.5" fill="#F2EFE7"></circle>
+
+                <text x="404" y="139" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">d&#8320; = 18.1 &#956;m</text>
+                <text x="510" y="159" fill="#F2EFE7" font-family="JetBrains Mono, monospace" font-size="10">&#952; = 64.0&#176;</text>
+                <text x="562" y="124" fill="#F2EFE7" font-family="JetBrains Mono, monospace" font-size="10">secondary sprout</text>
+
+                <!-- Bottom scale bar and legend -->
+                <line x1="32" y1="244" x2="104" y2="244" stroke="#F2EFE7" stroke-width="1.5"></line>
+                <line x1="32" y1="240" x2="32" y2="248" stroke="#F2EFE7" stroke-width="1.2"></line>
+                <line x1="104" y1="240" x2="104" y2="248" stroke="#F2EFE7" stroke-width="1.2"></line>
+                <text x="114" y="247" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">50 &#956;m</text>
+                <text x="648" y="247" text-anchor="end" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">Murray's law: +14.6% density (n = 48)</text>
+              </svg>
+            </div>
+
+            <div id="panel-hypoxia" class="fig-panel" role="tabpanel" aria-labelledby="tab-hypoxia" data-fig-panel="hypoxia" hidden>
+              <svg viewBox="0 0 680 264" role="img" aria-labelledby="svg-hypoxia-title svg-hypoxia-desc" width="100%">
+                <title id="svg-hypoxia-title">Vessel junction density under normoxia versus mild hypoxia</title>
+                <desc id="svg-hypoxia-desc">Box and jitter plot comparing vessel junction density per square millimeter between 21 percent oxygen normoxia and 3 percent oxygen hypoxia across 48 specimens, p equals 0.0041.</desc>
+
+                <!-- Horizontal grid -->
+                <line x1="92" y1="54" x2="624" y2="54" stroke="rgba(242,239,231,0.10)" stroke-width="1"></line>
+                <line x1="92" y1="102" x2="624" y2="102" stroke="rgba(242,239,231,0.10)" stroke-width="1"></line>
+                <line x1="92" y1="150" x2="624" y2="150" stroke="rgba(242,239,231,0.10)" stroke-width="1"></line>
+                <line x1="92" y1="198" x2="624" y2="198" stroke="rgba(242,239,231,0.18)" stroke-width="1"></line>
+
+                <!-- Y axis -->
+                <line x1="92" y1="42" x2="92" y2="198" stroke="rgba(242,239,231,0.28)" stroke-width="1"></line>
+                <text x="80" y="58" text-anchor="end" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">180</text>
+                <text x="80" y="106" text-anchor="end" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">150</text>
+                <text x="80" y="154" text-anchor="end" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">120</text>
+                <text x="80" y="202" text-anchor="end" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">90</text>
+                <text x="26" y="124" transform="rotate(-90 26 124)" text-anchor="middle" fill="#C2C5BC" font-family="DM Sans, sans-serif" font-size="11">Junctions / mm&#178;</text>
+
+                <!-- Significance bracket -->
+                <path d="M236 62 L236 46 L478 46 L478 62" fill="none" stroke="#F2EFE7" stroke-width="1.2"></path>
+                <text x="357" y="39" text-anchor="middle" fill="#F2EFE7" font-family="JetBrains Mono, monospace" font-size="11">p = 0.0041 &middot; +14.6%</text>
+
+                <!-- Normoxia box plot -->
+                <line x1="236" y1="108" x2="236" y2="184" stroke="#7EB094" stroke-width="1.5"></line>
+                <line x1="216" y1="108" x2="256" y2="108" stroke="#7EB094" stroke-width="1.5"></line>
+                <line x1="216" y1="184" x2="256" y2="184" stroke="#7EB094" stroke-width="1.5"></line>
+                <rect x="196" y="128" width="80" height="40" fill="rgba(59,91,74,0.34)" stroke="#7EB094" stroke-width="1.5"></rect>
+                <line x1="196" y1="149" x2="276" y2="149" stroke="#F2EFE7" stroke-width="1.75"></line>
+
+                <!-- Normoxia jitter points -->
+                <circle cx="212" cy="142" r="2.6" fill="#7EB094"></circle>
+                <circle cx="226" cy="161" r="2.6" fill="#7EB094"></circle>
+                <circle cx="241" cy="134" r="2.6" fill="#7EB094"></circle>
+                <circle cx="255" cy="154" r="2.6" fill="#7EB094"></circle>
+                <circle cx="220" cy="118" r="2.6" fill="#7EB094"></circle>
+                <circle cx="249" cy="172" r="2.6" fill="#7EB094"></circle>
+                <circle cx="233" cy="147" r="2.6" fill="#7EB094"></circle>
+                <circle cx="262" cy="139" r="2.6" fill="#7EB094"></circle>
+                <circle cx="206" cy="164" r="2.6" fill="#7EB094"></circle>
+                <circle cx="239" cy="122" r="2.6" fill="#7EB094"></circle>
+                <circle cx="228" cy="176" r="2.6" fill="#7EB094"></circle>
+                <circle cx="251" cy="131" r="2.6" fill="#7EB094"></circle>
+
+                <!-- Hypoxia box plot -->
+                <line x1="478" y1="74" x2="478" y2="152" stroke="#7F9BF0" stroke-width="1.5"></line>
+                <line x1="458" y1="74" x2="498" y2="74" stroke="#7F9BF0" stroke-width="1.5"></line>
+                <line x1="458" y1="152" x2="498" y2="152" stroke="#7F9BF0" stroke-width="1.5"></line>
+                <rect x="438" y="92" width="80" height="44" fill="rgba(34,58,140,0.38)" stroke="#7F9BF0" stroke-width="1.5"></rect>
+                <line x1="438" y1="114" x2="518" y2="114" stroke="#F2EFE7" stroke-width="1.75"></line>
+
+                <!-- Hypoxia jitter points -->
+                <circle cx="452" cy="106" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="468" cy="86" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="484" cy="122" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="501" cy="98" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="460" cy="134" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="492" cy="79" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="474" cy="111" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="507" cy="126" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="446" cy="94" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="480" cy="142" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="495" cy="109" r="2.6" fill="#7F9BF0"></circle>
+                <circle cx="465" cy="118" r="2.6" fill="#7F9BF0"></circle>
+
+                <!-- X axis labels -->
+                <text x="236" y="222" text-anchor="middle" fill="#F2EFE7" font-family="DM Sans, sans-serif" font-size="12">Normoxia (21% O&#8322;)</text>
+                <text x="236" y="239" text-anchor="middle" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">median 121.4 &middot; n = 24</text>
+                <text x="478" y="222" text-anchor="middle" fill="#F2EFE7" font-family="DM Sans, sans-serif" font-size="12">Hypoxia (3% O&#8322;)</text>
+                <text x="478" y="239" text-anchor="middle" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">median 139.1 &middot; n = 24</text>
+              </svg>
+            </div>
+
+            <div id="panel-pipeline" class="fig-panel" role="tabpanel" aria-labelledby="tab-pipeline" data-fig-panel="pipeline" hidden>
+              <svg viewBox="0 0 680 264" role="img" aria-labelledby="svg-pipeline-title svg-pipeline-desc" width="100%">
+                <title id="svg-pipeline-title">Four-stage confocal microscopy analysis pipeline</title>
+                <desc id="svg-pipeline-desc">Workflow from tissue fixation to confocal z-stack acquisition, VascTrace skeletonization, and topological graph metrics.</desc>
+
+                <!-- Step 1 -->
+                <rect x="28" y="68" width="136" height="118" rx="6" fill="rgba(242,239,231,0.03)" stroke="rgba(242,239,231,0.22)" stroke-width="1.25"></rect>
+                <text x="42" y="90" fill="#7EB094" font-family="JetBrains Mono, monospace" font-size="10">01</text>
+                <rect x="74" y="102" width="44" height="30" rx="3" fill="none" stroke="#7EB094" stroke-width="1.5"></rect>
+                <circle cx="96" cy="117" r="6" fill="none" stroke="#F2EFE7" stroke-width="1.2"></circle>
+                <text x="96" y="156" text-anchor="middle" fill="#F2EFE7" font-family="DM Sans, sans-serif" font-size="13" font-weight="500">Fixation</text>
+                <text x="96" y="173" text-anchor="middle" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="9.5">4% PFA &middot; CD31</text>
+
+                <!-- Connector 1-2 -->
+                <line x1="164" y1="127" x2="188" y2="127" stroke="#C2C5BC" stroke-width="1.25"></line>
+                <polyline points="183,122 189,127 183,132" fill="none" stroke="#C2C5BC" stroke-width="1.25"></polyline>
+
+                <!-- Step 2 -->
+                <rect x="190" y="68" width="136" height="118" rx="6" fill="rgba(242,239,231,0.03)" stroke="rgba(242,239,231,0.22)" stroke-width="1.25"></rect>
+                <text x="204" y="90" fill="#7EB094" font-family="JetBrains Mono, monospace" font-size="10">02</text>
+                <rect x="236" y="101" width="38" height="22" fill="none" stroke="#C2C5BC" stroke-width="1.2"></rect>
+                <rect x="241" y="107" width="38" height="22" fill="none" stroke="#7EB094" stroke-width="1.4"></rect>
+                <rect x="246" y="113" width="38" height="22" fill="#202622" stroke="#F2EFE7" stroke-width="1.4"></rect>
+                <text x="258" y="156" text-anchor="middle" fill="#F2EFE7" font-family="DM Sans, sans-serif" font-size="13" font-weight="500">Confocal Z-Stack</text>
+                <text x="258" y="173" text-anchor="middle" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="9.5">314 stacks &middot; 1.0 &#956;m</text>
+
+                <!-- Connector 2-3 -->
+                <line x1="326" y1="127" x2="350" y2="127" stroke="#C2C5BC" stroke-width="1.25"></line>
+                <polyline points="345,122 351,127 345,132" fill="none" stroke="#C2C5BC" stroke-width="1.25"></polyline>
+
+                <!-- Step 3 -->
+                <rect x="352" y="68" width="136" height="118" rx="6" fill="rgba(34,58,140,0.16)" stroke="#7F9BF0" stroke-width="1.25"></rect>
+                <text x="366" y="90" fill="#7F9BF0" font-family="JetBrains Mono, monospace" font-size="10">03</text>
+                <path d="M398 118 L418 118 L434 104 M418 118 L438 131 M434 104 L445 110" fill="none" stroke="#7F9BF0" stroke-width="1.6" stroke-linecap="round"></path>
+                <circle cx="418" cy="118" r="2.5" fill="#F2EFE7"></circle>
+                <text x="420" y="156" text-anchor="middle" fill="#F2EFE7" font-family="DM Sans, sans-serif" font-size="13" font-weight="500">Skeletonize</text>
+                <text x="420" y="173" text-anchor="middle" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="9.5">VascTrace &middot; 0.89 IoU</text>
+
+                <!-- Connector 3-4 -->
+                <line x1="488" y1="127" x2="512" y2="127" stroke="#C2C5BC" stroke-width="1.25"></line>
+                <polyline points="507,122 513,127 507,132" fill="none" stroke="#C2C5BC" stroke-width="1.25"></polyline>
+
+                <!-- Step 4 -->
+                <rect x="514" y="68" width="138" height="118" rx="6" fill="rgba(242,239,231,0.03)" stroke="rgba(242,239,231,0.22)" stroke-width="1.25"></rect>
+                <text x="528" y="90" fill="#7EB094" font-family="JetBrains Mono, monospace" font-size="10">04</text>
+                <line x1="564" y1="130" x2="564" y2="112" stroke="#7EB094" stroke-width="1.75"></line>
+                <line x1="582" y1="130" x2="582" y2="103" stroke="#7F9BF0" stroke-width="1.75"></line>
+                <line x1="600" y1="130" x2="600" y2="118" stroke="#F2EFE7" stroke-width="1.75"></line>
+                <line x1="554" y1="130" x2="610" y2="130" stroke="#C2C5BC" stroke-width="1"></line>
+                <text x="583" y="156" text-anchor="middle" fill="#F2EFE7" font-family="DM Sans, sans-serif" font-size="13" font-weight="500">Graph Metrics</text>
+                <text x="583" y="173" text-anchor="middle" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="9.5">Angles &amp; degree</text>
+
+                <!-- Footer annotation -->
+                <text x="28" y="226" fill="#C2C5BC" font-family="JetBrains Mono, monospace" font-size="10">Batch runtime: 1.4 s per stack &middot; Reproducible Snakemake workflow</text>
+              </svg>
+            </div>
+          </div>
+
+          <div class="chamber-footer">
+            <div class="chamber-stats" aria-label="Study metrics">
+              <span>314 z-stacks</span>
+              <span class="meta-sep" aria-hidden="true">&middot;</span>
+              <span>n = 48 specimens</span>
+              <span class="meta-sep" aria-hidden="true">&middot;</span>
+              <span>p = 0.0041</span>
+            </div>
+            <button type="button" class="btn btn-light" data-study-open="vascular-hypoxia">Open lab monograph</button>
+          </div>
+        </article>
+
+        <div class="study-grid">
+          <article class="study-card study-card-wide">
+            <div class="study-meta">
+              <span class="specimen-tag">ECO-2025-11</span>
+              <span>Western Ghats &middot; 2025&ndash;2026</span>
+            </div>
+            <h3 class="study-title">Pollinator Fidelity in <em>Rosa canina</em></h3>
+            <p class="study-copy">Timed visitation logs across <span class="mono-num">427 transects</span> tracking floral constancy, pollen-foraging intervals, and nectar-robbing trade-offs among 19 alpine morphospecies.</p>
+            <div class="study-footer">
+              <span class="study-stat">62.4% floral constancy</span>
+              <button type="button" class="study-link" data-study-open="rosa-pollinators">Open lab monograph <span aria-hidden="true">&rarr;</span></button>
+            </div>
+          </article>
+
+          <article class="study-card study-card-narrow">
+            <div class="study-meta">
+              <span class="specimen-tag">TOOL-2026-02</span>
+              <span>Python &middot; scikit-image</span>
+            </div>
+            <h3 class="study-title">VascTrace: Skeletonization CLI</h3>
+            <p class="study-copy">Open-source command-line pipeline turning multi-channel confocal stacks into validated bifurcation graphs at <span class="mono-num">0.89 IoU</span> against manual tracings.</p>
+            <div class="study-footer">
+              <span class="study-stat">314 stacks validated</span>
+              <button type="button" class="study-link" data-study-open="vasc-trace">Open lab monograph <span aria-hidden="true">&rarr;</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="methods" class="chapter reveal" aria-labelledby="methods-heading">
+        <header class="chapter-header">
+          <h2 id="methods-heading">Notebook &amp; wet-lab methods</h2>
+          <p class="chapter-lead">Core bench protocols, field survey routines, and computational workflows practiced across rotation labs and undergraduate coursework.</p>
+        </header>
+
+        <div class="methods-split">
+          <figure class="methods-plate">
+            <div class="methods-frame">
+              <img src="assets/media/notebook-anatomy-sketches.jpg" width="736" height="736" loading="lazy" alt="Archival sheet of cobalt fountain-pen anatomical notes interspersed with ink sketches of a human heart, brain, skull, ribcage, and proportional skeleton">
+            </div>
+            <figcaption class="plate-caption">Plate II &middot; Fountain-pen anatomical &amp; morphometry study sheet</figcaption>
+          </figure>
+
+          <div class="protocol-ledger">
+            <div class="protocol-row">
+              <h3>Imaging &amp; Histology</h3>
+              <p>Confocal microscopy (Zeiss LSM 710), whole-mount immunohistochemistry, paraffin sectioning, and Z-projection calibration.</p>
+            </div>
+            <div class="protocol-row">
+              <h3>Molecular Bench</h3>
+              <p>RT-qPCR (SYBR Green), Western blotting, CRISPRi knockdown, and sterile primary endothelial culture under controlled gas mixes.</p>
+            </div>
+            <div class="protocol-row">
+              <h3>Field Ecology</h3>
+              <p>Belt transect surveying, botanical voucher pressing, timed pollinator netting, and floral morphometric logging.</p>
+            </div>
+            <div class="protocol-row">
+              <h3>Quantitative Analysis</h3>
+              <p>Python (NumPy, scikit-image, NetworkX), R (tidyverse, brms), ImageJ/Fiji macros, and Bayesian GLMs.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="publications" class="chapter reveal" aria-labelledby="publications-heading">
+        <header class="chapter-header">
+          <h2 id="publications-heading">Publications &amp; posters</h2>
+          <p class="chapter-lead">Sample manuscripts, symposium posters, and archived datasets prepared during Honours research. Identifiers use placeholder <span class="mono-num">.example</span> DOIs.</p>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter publications by type">
+          <button type="button" class="filter-btn is-active" data-pub-filter="all" aria-pressed="true">All (5)</button>
+          <button type="button" class="filter-btn" data-pub-filter="preprint" aria-pressed="false">Preprints (2)</button>
+          <button type="button" class="filter-btn" data-pub-filter="poster" aria-pressed="false">Posters (2)</button>
+          <button type="button" class="filter-btn" data-pub-filter="dataset" aria-pressed="false">Datasets (1)</button>
+        </div>
+
+        <ol class="bib-list">
+          <li class="bib-row" data-pub-type="preprint">
+            <div class="bib-year">2026</div>
+            <div class="bib-body">
+              <p class="bib-citation"><strong>Subramanian, K.</strong>, Deshmukh, R., &amp; Kulkarni, A. Mild hypoxia shifts endothelial bifurcation geometry prior to lumen remodeling.</p>
+              <div class="bib-meta">
+                <span class="bib-badge bib-badge-cobalt">bioRxiv preprint</span>
+                <span class="bib-doi">doi:10.1101/2026.03.000014.example</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="bib-row" data-pub-type="preprint">
+            <div class="bib-year">2026</div>
+            <div class="bib-body">
+              <p class="bib-citation"><strong>Subramanian, K.</strong> &amp; Nair, S. VascTrace: reproducible 3D vascular skeletonization from noisy confocal z-stacks.</p>
+              <div class="bib-meta">
+                <span class="bib-badge bib-badge-cobalt">bioRxiv preprint</span>
+                <span class="bib-doi">doi:10.1101/2026.01.000089.example</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="bib-row" data-pub-type="poster">
+            <div class="bib-year">2025</div>
+            <div class="bib-body">
+              <p class="bib-citation"><strong>Subramanian, K.</strong> &amp; Rao, P. Floral constancy and nectar-robbing trade-offs in high-elevation <em>Rosa canina</em> stands.</p>
+              <div class="bib-meta">
+                <span class="bib-badge bib-badge-sage">Poster</span>
+                <span class="bib-doi">Ecological Society of India Annual Meeting, Bengaluru</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="bib-row" data-pub-type="poster">
+            <div class="bib-year">2025</div>
+            <div class="bib-body">
+              <p class="bib-citation"><strong>Subramanian, K.</strong> &amp; Deshmukh, R. Batch-free normalization of CD31 intensity across multi-day confocal acquisitions.</p>
+              <div class="bib-meta">
+                <span class="bib-badge bib-badge-sage">Poster</span>
+                <span class="bib-doi">IISER Pune Undergraduate Research Symposium</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="bib-row" data-pub-type="dataset">
+            <div class="bib-year">2026</div>
+            <div class="bib-body">
+              <p class="bib-citation"><strong>Subramanian, K.</strong> Annotated confocal z-stacks (<span class="mono-num">n = 314</span>) and Western Ghats pollinator transect logs (<span class="mono-num">n = 427</span>).</p>
+              <div class="bib-meta">
+                <span class="bib-badge bib-badge-neutral">Dataset</span>
+                <span class="bib-doi">doi:10.5281/zenodo.0000000.example</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <section id="curriculum" class="chapter reveal" aria-labelledby="curriculum-heading">
+        <header class="chapter-header">
+          <h2 id="curriculum-heading">Lab rotations &amp; record</h2>
+          <p class="chapter-lead">Training across developmental morphogenesis, field ecology, and undergraduate laboratory instruction.</p>
+        </header>
+
+        <div class="record-list">
+          <div class="record-row">
+            <div class="record-date">2025&ndash;2026</div>
+            <div class="record-body">
+              <h3>Vascular Morphogenesis Lab, IISER Pune</h3>
+              <p class="record-role">Undergraduate Honours Researcher &middot; Advisor: Dr. R. Deshmukh</p>
+              <p class="record-detail">Hypoxia-chamber culture, CD31 whole-mount staining, 314 confocal z-stacks, and graph-based bifurcation modeling.</p>
+            </div>
+          </div>
+
+          <div class="record-row">
+            <div class="record-date">Summer 2025</div>
+            <div class="record-body">
+              <h3>Plant&ndash;Insect Ecology Group, NCBS Bengaluru</h3>
+              <p class="record-role">Visiting Research Intern &middot; Advisor: Dr. P. Rao</p>
+              <p class="record-detail">Conducted 427 alpine meadow transects in the Western Ghats, herbarium voucher pressing, and Bayesian constancy modeling in R.</p>
+            </div>
+          </div>
+
+          <div class="record-row">
+            <div class="record-date">2024&ndash;2025</div>
+            <div class="record-body">
+              <h3>Department of Biology, IISER Pune</h3>
+              <p class="record-role">Teaching Assistant, Cell Biology Laboratory</p>
+              <p class="record-detail">Guided 60 second-year undergraduates through sterile pipetting, brightfield histology, and reproducible ImageJ quantification.</p>
+            </div>
+          </div>
+
+          <div class="record-row">
+            <div class="record-date">2023&ndash;2027</div>
+            <div class="record-body">
+              <h3>IISER Pune</h3>
+              <p class="record-role">B.S. Honours, Molecular &amp; Organismal Biology &middot; <span class="mono-num">CGPA 9.14 / 10</span></p>
+              <p class="record-detail">Coursework: Developmental Biology, Biostatistics, Imaging Physics, Evolution &amp; Ecology, and Computational Genomics.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="chapter chapter-contact reveal" aria-labelledby="contact-heading">
+        <header class="chapter-header">
+          <h2 id="contact-heading">Rotations &amp; colophon</h2>
+          <p class="chapter-lead">Seeking Summer 2027 PhD or Research Fellowship rotations in vascular morphogenesis, quantitative microscopy, or plant&ndash;pollinator ecology. Based in Pune, India.</p>
+        </header>
+
+        <div class="contact-panel">
+          <a class="contact-email" href="mailto:kavya.subramanian@students.example.edu">kavya.subramanian@students.example.edu</a>
+
+          <div class="contact-actions">
+            <button type="button" id="copy-email-btn" class="btn btn-secondary">Copy email</button>
+            <button type="button" class="btn btn-primary" data-print-cv>Print / Save CV as PDF</button>
+            <span id="copy-email-status" class="copy-status" role="status" aria-live="polite"></span>
+          </div>
+        </div>
+
+        <footer class="site-footer colophon">
+          <p>Sample undergraduate biology portfolio. Contact address (<span class="mono-num">.example.edu</span>) and publication DOIs are placeholder identifiers for demonstration.</p>
+          <p>Specimen plate video and botanical/anatomical reference illustrations adapted for editorial layout. &copy; 2027 Kavya Subramanian &middot; Pune, India.</p>
+        </footer>
+      </section>
+    </div>
+  </main>
+
+  <div class="monograph-overlay" id="monograph-overlay" hidden></div>
+  <aside class="monograph-drawer" id="monograph-drawer" role="dialog" aria-modal="true" aria-labelledby="monograph-title" hidden>
+    <div class="monograph-drawer-head">
+      <span id="monograph-code" class="monograph-code"></span>
+      <button type="button" id="monograph-close" class="monograph-close" aria-label="Close lab monograph">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <h2 id="monograph-title" class="monograph-title"></h2>
+    <p id="monograph-meta" class="monograph-meta"></p>
+
+    <div id="monograph-metrics" class="monograph-metrics"></div>
+
+    <div class="monograph-section">
+      <h3>Abstract</h3>
+      <p id="monograph-abstract"></p>
+    </div>
+
+    <div class="monograph-section">
+      <h3>Protocol summary</h3>
+      <ol id="monograph-protocol" class="monograph-protocol"></ol>
+    </div>
+
+    <div id="monograph-links" class="monograph-links"></div>
+  </aside>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

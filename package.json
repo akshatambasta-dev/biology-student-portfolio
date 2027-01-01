@@ -1,0 +1,12 @@
+{
+  "name": "biology-student-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Editorial academic monograph and research portfolio for Kavya Subramanian, B.S. Honours Biology at IISER Pune.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
